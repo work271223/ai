@@ -14,6 +14,10 @@ const KNOWLEDGE_BASE_DIR = path.join(__dirname, 'knowledge-base');
 const OPENROUTER_API_KEY = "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";
 // const MINITOOLAI_API_KEY = "sk-tkmBVxw16PgFTLUsNBkqh9c7IcsJsDheNumZYHJG95nSQzQ6EiBFvP0lnKF";
 const dbPath = path.join(__dirname, 'deposits.db');
+const dbDir = path.dirname(dbPath);
+if (!fs.existsSync(dbDir)) {
+  fs.mkdirSync(dbDir, { recursive: true });
+}
 const db = new sqlite3.Database(dbPath);
 
 // Убедиться, что папка существует
