@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Pocket Option Retention AI Helper</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; }
+    .answer-option { margin: 8px 0; padding: 8px; border: 1px solid #ccc; cursor: pointer; }
+    .answer-option:hover { background: #f0f0f0; }
+    #stylesModal { display:none; position:fixed; left:0; top:0; width:100vw; height:100vh; z-index:9999; background:rgba(0,0,0,0.35); align-items:center; justify-content:center; }
+    #stylesModal > div { background:#fff; color:#222; border-radius:10px; padding:18px; min-width:260px; max-width:90vw; max-height:80vh; overflow-y:auto; position:relative; }
+  </style>
+</head>
+<body>
+  <h3>Варианты ответа</h3>
+  <!-- Кнопка выгрузки всех чатов -->
+  <button id="exportAllChatsBtn" style="margin-bottom:8px;width:100%;background:#0eaaff;color:#fff;font-weight:bold;">⬇️ Выгрузить все чаты в Obsidian</button>
+  <!-- Поле поиска (пример, если есть) -->
+  <div id="searchContainer"></div>
+  <label for="styleSelect">Стиль общения:</label>
+  <select id="styleSelect"></select>
+  <button id="editStylesBtn" style="margin-left:8px;">⚙️</button>
+  <div id="answers"></div>
+  <div id="stylesModal">
+    <div>
+      <h4>Стили общения</h4>
+      <div id="stylesList"></div>
+      <button id="addStyleBtn">Добавить стиль</button>
+      <button id="closeStylesBtn" style="float:right;">Закрыть</button>
+    </div>
+  </div>
+  <button id="settingsBtn">Настройки</button>
+  <script src="popup.js"></script>
+</body>
+</html>

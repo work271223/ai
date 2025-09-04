@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Pocket Option Retention AI Helper",
+  "version": "0.1.0",
+  "description": "Упрощает работу ретеншн-менеджера на Pocket Option с помощью ИИ и базы знаний.",
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
